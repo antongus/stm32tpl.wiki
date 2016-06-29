@@ -11,6 +11,7 @@ supported chips:
   * STM32L1XX (work in progress)
 
 Modules:
+  * [GPIO](gpio)
   * [USART](usart)
-  * SPI
-  * DMA
+  * [SPI](spi)
+  * [DMA](dma)
